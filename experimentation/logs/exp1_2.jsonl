@@ -1,0 +1,60 @@
+{"strategy": "FedAvg", "round": 1, "in_dist_f1": 0.4319096230361151, "in_dist_auc": 0.8962323219396784, "ood_f1": 0.4453926137970488, "ood_auc": 0.8827343964559158}
+{"strategy": "FedAvg", "round": 2, "in_dist_f1": 0.4319096230361151, "in_dist_auc": 0.8966967660581242, "ood_f1": 0.4452466666666667, "ood_auc": 0.8831542639976524}
+{"strategy": "FedAvg", "round": 3, "in_dist_f1": 0.4388163141151117, "in_dist_auc": 0.896781664445367, "ood_f1": 0.4601439519213138, "ood_auc": 0.8832969291277278}
+{"strategy": "FedAvg", "round": 4, "in_dist_f1": 0.5053540426581393, "in_dist_auc": 0.8969495884613103, "ood_f1": 0.562250233426704, "ood_auc": 0.883557661951659}
+{"strategy": "FedAvg", "round": 5, "in_dist_f1": 0.5253143399238055, "in_dist_auc": 0.8974065415455876, "ood_f1": 0.6155416259043202, "ood_auc": 0.8839193512094667}
+{"strategy": "FedAvg", "round": 6, "in_dist_f1": 0.5206499661475965, "in_dist_auc": 0.8971599616708752, "ood_f1": 0.6044437692278476, "ood_auc": 0.8837895195243755}
+{"strategy": "FedAvg", "round": 7, "in_dist_f1": 0.5253143399238055, "in_dist_auc": 0.8980370369214348, "ood_f1": 0.6153484814846993, "ood_auc": 0.884614923927616}
+{"strategy": "FedAvg", "round": 8, "in_dist_f1": 0.5312608845948319, "in_dist_auc": 0.8986974964339557, "ood_f1": 0.6215729106489505, "ood_auc": 0.8851507202557107}
+{"strategy": "FedAvg", "round": 9, "in_dist_f1": 0.5351941967857019, "in_dist_auc": 0.8991850379077542, "ood_f1": 0.6236566635353799, "ood_auc": 0.8855355097144901}
+{"strategy": "FedAvg", "round": 10, "in_dist_f1": 0.5410484166932714, "in_dist_auc": 0.8996351242107102, "ood_f1": 0.627544227886057, "ood_auc": 0.8859004073335438}
+{"strategy": "FedAvg", "round": 11, "in_dist_f1": 0.5455643620152378, "in_dist_auc": 0.8999896998280184, "ood_f1": 0.6328166440033156, "ood_auc": 0.8862094794669158}
+{"strategy": "FedAvg", "round": 12, "in_dist_f1": 0.5519601258112183, "in_dist_auc": 0.9003193053314316, "ood_f1": 0.6372868379073384, "ood_auc": 0.886489034676824}
+{"strategy": "FedAvg", "round": 13, "in_dist_f1": 0.5582917898510527, "in_dist_auc": 0.9006844932471447, "ood_f1": 0.6417278188315343, "ood_auc": 0.8867696593404806}
+{"strategy": "FedAvg", "round": 14, "in_dist_f1": 0.5658071544271347, "in_dist_auc": 0.9010359476002161, "ood_f1": 0.6489616431340717, "ood_auc": 0.886998308551951}
+{"strategy": "FedAvg", "round": 15, "in_dist_f1": 0.5793586576836071, "in_dist_auc": 0.9014560697664983, "ood_f1": 0.6555006677145254, "ood_auc": 0.8872111298479408}
+{"strategy": "FedAvg", "round": 16, "in_dist_f1": 0.5890366987866813, "in_dist_auc": 0.9019192653792493, "ood_f1": 0.6601339073200998, "ood_auc": 0.8873925092037189}
+{"strategy": "FedAvg", "round": 17, "in_dist_f1": 0.5950121587441296, "in_dist_auc": 0.9023587393838, "ood_f1": 0.6665692025207801, "ood_auc": 0.8875563495180185}
+{"strategy": "FedAvg", "round": 18, "in_dist_f1": 0.5985709913111986, "in_dist_auc": 0.9027894738484876, "ood_f1": 0.6760587361102982, "ood_auc": 0.8877486373020335}
+{"strategy": "FedAvg", "round": 19, "in_dist_f1": 0.600932688124978, "in_dist_auc": 0.9032607847482544, "ood_f1": 0.6856214756685859, "ood_auc": 0.887916541540578}
+{"strategy": "FedAvg", "round": 20, "in_dist_f1": 0.6038727265534244, "in_dist_auc": 0.9036172331241045, "ood_f1": 0.6918288784848038, "ood_auc": 0.8880626289226494}
+{"strategy": "Weighted FedAvg", "round": 1, "in_dist_f1": 0.4319096230361151, "in_dist_auc": 0.8962273279168993, "ood_f1": 0.44496159894388426, "ood_auc": 0.8830024015653382}
+{"strategy": "Weighted FedAvg", "round": 2, "in_dist_f1": 0.4319096230361151, "in_dist_auc": 0.8966443288189447, "ood_f1": 0.4452466666666667, "ood_auc": 0.883252653742532}
+{"strategy": "Weighted FedAvg", "round": 3, "in_dist_f1": 0.4388163141151117, "in_dist_auc": 0.8966973903109716, "ood_f1": 0.4601439519213138, "ood_auc": 0.8833929660743605}
+{"strategy": "Weighted FedAvg", "round": 4, "in_dist_f1": 0.5005332947984833, "in_dist_auc": 0.8970145107574372, "ood_f1": 0.5554162126601015, "ood_auc": 0.8837026798799816}
+{"strategy": "Weighted FedAvg", "round": 5, "in_dist_f1": 0.5239851981454732, "in_dist_auc": 0.8974677183246302, "ood_f1": 0.6142234940230838, "ood_auc": 0.8840083297613578}
+{"strategy": "Weighted FedAvg", "round": 6, "in_dist_f1": 0.5159506206489274, "in_dist_auc": 0.8971874287961598, "ood_f1": 0.6000750710141093, "ood_auc": 0.8838780702947671}
+{"strategy": "Weighted FedAvg", "round": 7, "in_dist_f1": 0.5239851981454732, "in_dist_auc": 0.8982274340398835, "ood_f1": 0.614882886653341, "ood_auc": 0.8847853948551576}
+{"strategy": "Weighted FedAvg", "round": 8, "in_dist_f1": 0.5306029319491188, "in_dist_auc": 0.8989809072266631, "ood_f1": 0.6202673198593475, "ood_auc": 0.8853325273929884}
+{"strategy": "Weighted FedAvg", "round": 9, "in_dist_f1": 0.5351941967857019, "in_dist_auc": 0.8995751959373623, "ood_f1": 0.6236566635353799, "ood_auc": 0.8857804146229407}
+{"strategy": "Weighted FedAvg", "round": 10, "in_dist_f1": 0.5397521773501833, "in_dist_auc": 0.9000496281013661, "ood_f1": 0.6265744438179692, "ood_auc": 0.8861735458209598}
+{"strategy": "Weighted FedAvg", "round": 11, "in_dist_f1": 0.5442773909325785, "in_dist_auc": 0.9004204342927059, "ood_f1": 0.6302489313552929, "ood_auc": 0.8864935263825684}
+{"strategy": "Weighted FedAvg", "round": 12, "in_dist_f1": 0.5494095922676656, "in_dist_auc": 0.9008524172630883, "ood_f1": 0.6356937204756596, "ood_auc": 0.8868051652049374}
+{"strategy": "Weighted FedAvg", "round": 13, "in_dist_f1": 0.5551338815095931, "in_dist_auc": 0.9012837759806231, "ood_f1": 0.6391936624888213, "ood_auc": 0.8870586257433772}
+{"strategy": "Weighted FedAvg", "round": 14, "in_dist_f1": 0.5608068239945806, "in_dist_auc": 0.9018050271081799, "ood_f1": 0.6455115111205507, "ood_auc": 0.8872913388790926}
+{"strategy": "Weighted FedAvg", "round": 15, "in_dist_f1": 0.5664294344348317, "in_dist_auc": 0.9023799639806107, "ood_f1": 0.65146000647422, "ood_auc": 0.8875251214685567}
+{"strategy": "Weighted FedAvg", "round": 16, "in_dist_f1": 0.5793586576836071, "in_dist_auc": 0.9029274337277571, "ood_f1": 0.6564297898325129, "ood_auc": 0.8877118480930785}
+{"strategy": "Weighted FedAvg", "round": 17, "in_dist_f1": 0.5884360849878092, "in_dist_auc": 0.903402490144608, "ood_f1": 0.6610568673776464, "ood_auc": 0.8879248832798179}
+{"strategy": "Weighted FedAvg", "round": 18, "in_dist_f1": 0.5944171044876501, "in_dist_auc": 0.9038713040329855, "ood_f1": 0.6693092314214837, "ood_auc": 0.8881208072065783}
+{"strategy": "Weighted FedAvg", "round": 19, "in_dist_f1": 0.5973868949478706, "in_dist_auc": 0.9042789411423204, "ood_f1": 0.6771657750040931, "ood_auc": 0.8883071060496003}
+{"strategy": "Weighted FedAvg", "round": 20, "in_dist_f1": 0.5997529192140639, "in_dist_auc": 0.9046054253814966, "ood_f1": 0.6847303500995839, "ood_auc": 0.8885068800098561}
+{"strategy": "FedDrift", "round": 1, "in_dist_f1": 0.4319096230361151, "in_dist_auc": 0.8962323219396784, "ood_f1": 0.4453926137970488, "ood_auc": 0.8827343964559158}
+{"strategy": "FedDrift", "round": 2, "in_dist_f1": 0.4319096230361151, "in_dist_auc": 0.8966967660581242, "ood_f1": 0.4452466666666667, "ood_auc": 0.8831542639976524}
+{"strategy": "FedDrift", "round": 3, "in_dist_f1": 0.4388163141151117, "in_dist_auc": 0.896781664445367, "ood_f1": 0.4601439519213138, "ood_auc": 0.8832969291277278}
+{"strategy": "FedDrift", "round": 4, "in_dist_f1": 0.5053540426581393, "in_dist_auc": 0.8969495884613103, "ood_f1": 0.562250233426704, "ood_auc": 0.883557661951659}
+{"strategy": "FedDrift", "round": 5, "in_dist_f1": 0.5253143399238055, "in_dist_auc": 0.8974065415455876, "ood_f1": 0.6155416259043202, "ood_auc": 0.8839193512094667}
+{"strategy": "FedDrift", "round": 6, "in_dist_f1": 0.5206499661475965, "in_dist_auc": 0.8971599616708752, "ood_f1": 0.6044437692278476, "ood_auc": 0.8837895195243755}
+{"strategy": "FedDrift", "round": 7, "in_dist_f1": 0.5253143399238055, "in_dist_auc": 0.8980370369214348, "ood_f1": 0.6153484814846993, "ood_auc": 0.884614923927616}
+{"strategy": "FedDrift", "round": 8, "in_dist_f1": 0.5312608845948319, "in_dist_auc": 0.8986974964339557, "ood_f1": 0.6215729106489505, "ood_auc": 0.8851507202557107}
+{"strategy": "FedDrift", "round": 9, "in_dist_f1": 0.5351941967857019, "in_dist_auc": 0.8991850379077542, "ood_f1": 0.6236566635353799, "ood_auc": 0.8855355097144901}
+{"strategy": "FedDrift", "round": 10, "in_dist_f1": 0.5410484166932714, "in_dist_auc": 0.8996351242107102, "ood_f1": 0.627544227886057, "ood_auc": 0.8859004073335438}
+{"strategy": "FedDrift", "round": 11, "in_dist_f1": 0.5455643620152378, "in_dist_auc": 0.8999896998280184, "ood_f1": 0.6328166440033156, "ood_auc": 0.8862094794669158}
+{"strategy": "FedDrift", "round": 12, "in_dist_f1": 0.5519601258112183, "in_dist_auc": 0.9003193053314316, "ood_f1": 0.6372868379073384, "ood_auc": 0.886489034676824}
+{"strategy": "FedDrift", "round": 13, "in_dist_f1": 0.5582917898510527, "in_dist_auc": 0.9006844932471447, "ood_f1": 0.6417278188315343, "ood_auc": 0.8867696593404806}
+{"strategy": "FedDrift", "round": 14, "in_dist_f1": 0.5658071544271347, "in_dist_auc": 0.9010359476002161, "ood_f1": 0.6489616431340717, "ood_auc": 0.886998308551951}
+{"strategy": "FedDrift", "round": 15, "in_dist_f1": 0.5793586576836071, "in_dist_auc": 0.9014560697664983, "ood_f1": 0.6555006677145254, "ood_auc": 0.8872111298479408}
+{"strategy": "FedDrift", "round": 16, "in_dist_f1": 0.5890366987866813, "in_dist_auc": 0.9019192653792493, "ood_f1": 0.6601339073200998, "ood_auc": 0.8873925092037189}
+{"strategy": "FedDrift", "round": 17, "in_dist_f1": 0.5950121587441296, "in_dist_auc": 0.9023587393838, "ood_f1": 0.6665692025207801, "ood_auc": 0.8875563495180185}
+{"strategy": "FedDrift", "round": 18, "in_dist_f1": 0.5985709913111986, "in_dist_auc": 0.9027894738484876, "ood_f1": 0.6760587361102982, "ood_auc": 0.8877486373020335}
+{"strategy": "FedDrift", "round": 19, "in_dist_f1": 0.600932688124978, "in_dist_auc": 0.9032607847482544, "ood_f1": 0.6856214756685859, "ood_auc": 0.887916541540578}
+{"strategy": "FedDrift", "round": 20, "in_dist_f1": 0.6038727265534244, "in_dist_auc": 0.9036172331241045, "ood_f1": 0.6918288784848038, "ood_auc": 0.8880626289226494}

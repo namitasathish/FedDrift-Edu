@@ -1,0 +1,21 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+env/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Mac OS
+.DS_Store
+
+# Data and large files (as requested)
+dataset/
+*.zip
+experimentation.zip
+
+# Jupyter Notebook
+.ipynb_checkpoints

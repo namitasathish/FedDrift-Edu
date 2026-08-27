@@ -1,0 +1,8 @@
+{"strategy": "FedAvg", "round": 5, "explanation_drift": 0.0}
+{"strategy": "FedAvg", "round": 10, "explanation_drift": 0.0035842279156131918}
+{"strategy": "FedAvg", "round": 15, "explanation_drift": 0.0035979210280585594}
+{"strategy": "FedAvg", "round": 20, "explanation_drift": 0.003066124348686361}
+{"strategy": "FedDrift", "round": 5, "explanation_drift": 0.0}
+{"strategy": "FedDrift", "round": 10, "explanation_drift": 0.0035842279156131918}
+{"strategy": "FedDrift", "round": 15, "explanation_drift": 0.0035979210280585594}
+{"strategy": "FedDrift", "round": 20, "explanation_drift": 0.00306612434868625}

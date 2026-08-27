@@ -1,0 +1,14 @@
+flwr==1.6.0
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+river
+shap
+torch
+torchvision
+torchaudio
+jupyter
+papermill
+tqdm
